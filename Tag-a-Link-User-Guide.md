@@ -114,7 +114,7 @@ Tag a Link comes with four pre-defined filters to help users browse the tagged l
 ### Today, yesterday and other pre-defined sections
 Tagged links are organized into 9 pre-defined sections to enable user to find them easily. These sections are:
 
-![PredefinedSections](https://github.com/user-attachments/assets/b362717b-4fd8-45a3-903e-d2f2b4436e4a)
+ ![PredefinedSections](https://github.com/user-attachments/assets/b362717b-4fd8-45a3-903e-d2f2b4436e4a)  
 
 * Today
 * Yesterday
@@ -125,6 +125,7 @@ Tagged links are organized into 9 pre-defined sections to enable user to find th
 * This Year
 * Last Year
 * Previous Years
+
 
 
 
