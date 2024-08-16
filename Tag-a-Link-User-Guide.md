@@ -91,3 +91,42 @@ on the hover menu.
 
 The user can also **delete** the link by clicking the trash bin icon ![MenuDelete](https://github.com/user-attachments/assets/7890620c-ffc6-4249-8e79-ae50f67f6c53) on the hover menu to permanently remove the link.
 
+### Keyword Search
+Tag a Link also provide users the keyword search function to help users find the articles tagged before. 
+
+![SearchBox](https://github.com/user-attachments/assets/b67a8a95-16e8-4bda-91ef-fd46815cbbf0)
+
+By inputting the keyword in the **search box** and hit **"Enter"**, the search results will show up with the keywords found in the title or description **highlighted**.
+
+![textSearchResults](https://github.com/user-attachments/assets/8aa79291-d9d6-437f-baa5-1bd158737abe)
+
+
+To **clear the search**, users can click the remove search button 
+![removeSearch](https://github.com/user-attachments/assets/f8bda986-a733-475d-aab9-c406b3f1f3db)
+and get the whole tagged list back.
+
+### Pre-defined Filters
+Tag a Link comes with four pre-defined filters to help users browse the tagged links. **All** filter would show both "Visited" and "Unread" links. **Visited** filter shows only visited links while **Unread** filter shows only not visited links. **Archived** links only show when Archived filter is chosen.
+
+![TopMenus](https://github.com/user-attachments/assets/8f2000be-a901-4b43-aa62-646a6670a099)
+
+
+### Today, yesterday and other pre-defined sections
+Tagged links are organized into 9 pre-defined sections to enable user to find them easily. These sections are:
+
+![PredefinedSections](https://github.com/user-attachments/assets/b362717b-4fd8-45a3-903e-d2f2b4436e4a)
+
+* Today
+* Yesterday
+* This Week
+* Last Week
+* This Month
+* Last Month
+* This Year
+* Last Year
+* Previous Years
+
+
+
+
+
