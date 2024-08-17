@@ -3,8 +3,7 @@ Click the [link](https://chromewebstore.google.com/detail/jdafogofjinchgnokmlheh
 
 ![InstallFrChromeWebStore](https://github.com/user-attachments/assets/ddceb408-7f69-4e40-a98e-34275ac79921)
 
-
-
+<br/>
 
 ### Start using Tag a Link
 1. **Pin the Icon**: After installation, click the extension icon in the top right corner of your browser to view all installed extensions. Click the pin button next to Tag a Link to add its icon to the menu bar.
@@ -19,6 +18,7 @@ Click the [link](https://chromewebstore.google.com/detail/jdafogofjinchgnokmlheh
 
 ![SwitchOnSelectionFunction](https://github.com/user-attachments/assets/3a53aa9c-8783-4ac8-bab0-decc613bba34)
 
+<br/>
 
 ### Click a Link to Save it to **Tag a Link** Side Panel
 * **Selection Function Enabled**: Once the Selection function is active, your cursor will change to the **Tag a Link icon** when hovering over a link (see Image 1). An **orange border** will highlight the link.
@@ -26,6 +26,8 @@ Click the [link](https://chromewebstore.google.com/detail/jdafogofjinchgnokmlheh
 * **Save the Link**: Click the link to save it. The link, then marking with a Tag a Link icon and a green border (see Image 2), will be added to the side panel with a **link preview**.
 
 ![Click2SaveTagALink](https://github.com/user-attachments/assets/5643f60c-3781-4792-a844-fa14c51bf13f) 
+
+<br/>
 
 ### Saved Link: Link Preview Card
 A **Link Preview** card (as shown below) display the following information:
@@ -42,52 +44,62 @@ A **Link Preview** card (as shown below) display the following information:
 * **Description**: A brief summary of the page.
 * **Date Added**: When the link was saved.
 
+<br/>
 
-### Click the link preview to load the page
-After tagging, user can browse through the list on the side panel and load the articles one by one by **clicking the title** of the link preview cards.
+### Click the Link Preview to load the page
+* Browse the side panel and click the **title** on a Link Preview card to load the article.
 
+<br/>
 
-### What you can do after reading the article
-After reading or skimming through the page, user can click the button 
+### What You Can Do After Reading the Article
+After reading or skimming the article, user can click the button 
 ![hoverMenuBtn](https://github.com/user-attachments/assets/4f3b5266-c34c-4bba-8187-7bfa5ff7009b)
-to get the hover menus and choose either to:
+to bring up the hover menu to:
 
-* <u>bookmark</u> the link
-* add the link to Chrome's <u>reading list</u>
-* <u>archive</u> the link so it won't show up in the side panel
-* <u>delete</u> the link
+* **Bookmark the Link**: Add it to Chrome's bookmarks.
+* **Add to Reading List**: Save it to Chrome's reading list.
+* **Archive the Link**: Move it to the archive.
+* **Delete the Link**: Remove it permanently.
 
-### Save links to Chrome Bookmarks
-After clicking the bookmark icon
+<br/>
+
+### Save Links to Chrome Bookmarks
+* Clicking the bookmark icon
 ![MenuBookmark](https://github.com/user-attachments/assets/b9d79624-62be-4fcd-a6b2-7fec6f4f4d88)
- on the hover menus of a link preview card, a bookmark icon would show up on the top right corner of the card to indicate the link was added to Chrome Bookmarks.
+  in the hover menu to add the link to Chrome Bookmarks. An icon will appear on the top right corner of the card to indicate it has been saved. 
 
 ![BookmarkedLink](https://github.com/user-attachments/assets/16da8fba-9a1d-4e42-8f3e-182a4f03ba04)
 
-The added bookmarks are saved under the Tag-a-Link folder of the Chrome Bookmarks (as shown in the image).
+Bookmarks are stored in the **Tag-a-Link folder** in Chrome Bookmarks (see image).
 
 ![BookmarkedLinksInTag-a-LinkFolder](https://github.com/user-attachments/assets/ac4bbd4f-6cfb-4d8e-971d-2856345606fd)
 
-### Add link to Chrome Reading List
-After clicking the add-to-list icon ![MenuReadingList](https://github.com/user-attachments/assets/bdf96126-9531-454b-9e40-b50a7a7e7f0a) on the hover menus of a link preview card, a list icon would show up on the top right corner of the card to indicate the link was added to Chrome Reading List.
+<br/>
+
+### Add Link to Chrome Reading List
+Click the add-to-list icon ![MenuReadingList](https://github.com/user-attachments/assets/bdf96126-9531-454b-9e40-b50a7a7e7f0a) in the hover menu to add link to Chrome Reading List. An icon would show up on the top right corner of the card to show the link is saved.
 
 ![ReadingListedLink](https://github.com/user-attachments/assets/fad2aec3-b98e-46c1-b092-fa774bfb45b5)
 
-The user can find the added link in the Chrome Reading List (as shown in the image) indicated as "Unread" item.
+The link will be marked as "Unread" in Chrome Reading List (see image).
 
 ![ChromeReadingList](https://github.com/user-attachments/assets/6f04d520-6642-495a-bf2e-5f6d90a5f187)
 
-### Archive, unarchive and remove links
-After clicking the **archive** icon ![MenuArchive](https://github.com/user-attachments/assets/42e6e13a-1afc-48d9-9fd5-f00bdaffaf1c)
-on the hover menus of a link preview card, the card will be moved to the archive. The card would only show up when user click the **Archived** filter button on the top menu (as shown on the image).
+<br/>
+
+### Archive, Unarchive and Remove Links
+* **Archive**: Click the archive icon ![MenuArchive](https://github.com/user-attachments/assets/42e6e13a-1afc-48d9-9fd5-f00bdaffaf1c)
+in the hover menu to move the card to the archive.  It will only appear when the Archived filter is selected (see image).
 
 ![archivedLinks](https://github.com/user-attachments/assets/9ef6cc15-5db1-4758-a4c7-3aeb61f047b3)
 
-The user can **unarchive** the link by clicking the unarchive icon
+* **Unarchive**: Click the unarchive icon
 ![MenuUnarchive](https://github.com/user-attachments/assets/11da83bb-21fa-4986-9ad7-d69979ed8a9d)
-on the hover menu.
+to move the card back from the archive.
 
-The user can also **delete** the link by clicking the trash bin icon ![MenuDelete](https://github.com/user-attachments/assets/7890620c-ffc6-4249-8e79-ae50f67f6c53) on the hover menu to permanently remove the link.
+* **Delete**: Click the trash bin icon ![MenuDelete](https://github.com/user-attachments/assets/7890620c-ffc6-4249-8e79-ae50f67f6c53) to permanently remove the link.
+
+<br/>
 
 ### Keyword Search
 Tag a Link also provide users the keyword search function to help users find the articles tagged before. 
@@ -103,11 +115,14 @@ To **clear the search**, users can click the remove search button
 ![removeSearch](https://github.com/user-attachments/assets/f8bda986-a733-475d-aab9-c406b3f1f3db)
 and get the whole tagged list back.
 
+<br/>
+
 ### Pre-defined Filters
 Tag a Link comes with four pre-defined filters to help users browse the tagged links. **All** filter would show both "Visited" and "Unread" links. **Visited** filter shows only visited links while **Unread** filter shows only not visited links. **Archived** links only show when Archived filter is chosen.
 
 ![TopMenus](https://github.com/user-attachments/assets/8f2000be-a901-4b43-aa62-646a6670a099)
 
+<br/>
 
 ### Today, yesterday and other pre-defined sections
 Tagged links are organized into 9 pre-defined sections to enable user to find them easily. These sections are:
