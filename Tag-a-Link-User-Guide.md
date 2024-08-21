@@ -39,10 +39,17 @@ A **Link Preview** card (as shown below) display the following information:
 ![StatusFilter](https://github.com/user-attachments/assets/bcf9453d-dab4-4dfd-a0b2-6cbb7d8ca167)
 
 * **Title**: The title of the page.
-* **Thumbnail **: A thumbnail image from the page.
+* **Thumbnail**: A thumbnail image from the page.
 * **Host Name**: The website's name.
 * **Description**: A brief summary of the page.
 * **Date Added**: When the link was saved.
+
+<br/>
+
+### Temporarily Suppress Tag a Link Selection Function
+* There may be times when you need to temporarily suppress the Tag a Link Selection function, such as when clicking a button to navigate to the next page of search results.
+
+* To do this, simply hold the **Control key**, move the cursor over the button, and click. This will temporarily disable the Tag a Link Selection function, allowing you to click normally. 
 
 <br/>
 
