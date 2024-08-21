@@ -3,7 +3,8 @@ Are you tired of constantly switching between tabs or losing track of interestin
 Say hello to **Tag a Link**, your new Chrome Extension that transforms how you explore the web.\
 With Tag a Link, you can **focus on discovering** compelling content without the hassle of juggling multiple tabs.\
  \
-![BBCLandingPageBlurredCompared](https://github.com/user-attachments/assets/5f7c02f1-ce44-48f1-b7e7-ba960c3ad8c2)
+![wl-ma-promo2](https://github.com/user-attachments/assets/39b9faf4-110a-48ab-a75a-0172e35d573e)
+
 
 ## How Tag a Link Helps
 * **Fluid Browsing**: Allows for smooth and uninterrupted web browsing.
