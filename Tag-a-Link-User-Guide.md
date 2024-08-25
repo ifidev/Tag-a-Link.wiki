@@ -27,7 +27,7 @@ CTRL+click the <a href="https://chromewebstore.google.com/detail/jdafogofjinchgn
 
 ![Click2SaveTagALink](https://github.com/user-attachments/assets/5643f60c-3781-4792-a844-fa14c51bf13f) 
 
-* **Unselect the link**: In case you accidentally click the link and got it saved, you can simply click the **stamp** (as 2 above) to unselect the link and got it removed from the side panel.
+* **Unselect the link**:  If you accidentally save a link, simply click the **stamp** (as shown in 2 above) to unselect it, and it will be removed from the side panel.
 
 
 <br/>
