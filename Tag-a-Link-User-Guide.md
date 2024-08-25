@@ -20,12 +20,15 @@ CTRL+click the <a href="https://chromewebstore.google.com/detail/jdafogofjinchgn
 
 <br/>
 
-### Click a Link to Save it to **Tag a Link** Side Panel
+### Click a Link to Save it to "Tag a Link" Side Panel
 * **Selection Function Enabled**: Once the Selection function is active, your cursor will change to the **Tag a Link icon** when hovering over a link (see Image 1). An **orange border** will highlight the link.
 
 * **Save the Link**: Click the link to save it. The link, then marking with a Tag a Link icon and a green border (see Image 2), will be added to the side panel with a **link preview**.
 
 ![Click2SaveTagALink](https://github.com/user-attachments/assets/5643f60c-3781-4792-a844-fa14c51bf13f) 
+
+* **Unselect the link**: In case you accidentally click the link and got it saved, you can simply click the **stamp** (as 2 above) to unselect the link and got it removed from the side panel.
+
 
 <br/>
 
