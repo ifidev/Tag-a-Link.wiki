@@ -41,7 +41,7 @@ A **Link Preview** card (as shown below) display the following information:
 
 ![StatusFilter](https://github.com/user-attachments/assets/bcf9453d-dab4-4dfd-a0b2-6cbb7d8ca167)
 
-* **Title**: The title of the page.
+* **Title**: The title of the page. Due to space limitations, the full title may not be displayed. Hover over the title to view it in full as a tooltip.
 * **Thumbnail**: A thumbnail image from the page.
 * **Host Name**: The website's name.
 * **Description**: A brief summary of the page.
