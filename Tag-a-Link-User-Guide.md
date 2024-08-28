@@ -32,12 +32,20 @@ CTRL+click the <a href="https://chromewebstore.google.com/detail/jdafogofjinchgn
 
 <br/>
 
+### Tag the Current Page
+If you find a page you're browsing interesting and want to save it to Tag a Link, simply click the
+![AddCurrentPageButton-sm](https://github.com/user-attachments/assets/f923f2d2-0241-4de3-a5b4-8d5192c04afe)
+ button to add it to the side panel.
+
+
+<br/>
+
 ### Saved Link: Link Preview Card
 A **Link Preview** card (as shown below) display the following information:
 
 ![LinkPreviewShownInSidePanel](https://github.com/user-attachments/assets/18c41354-eede-4235-a42a-7bed4c4e3669)
 
-* **Color Bar**: Indicates the status of the page (Visited, Unread, or Archived) with colors matching the buttons at the header of the side panel.
+* **Color Bar**: Indicates the status of the page (Visited, Unread, or Archived) with colors matching the [filter buttons](#pre-defined-filters) at the header of the side panel.
 
 ![StatusFilter](https://github.com/user-attachments/assets/bcf9453d-dab4-4dfd-a0b2-6cbb7d8ca167)
 
