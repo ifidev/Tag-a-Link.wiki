@@ -34,7 +34,7 @@ CTRL+click the <a href="https://chromewebstore.google.com/detail/jdafogofjinchgn
 
 ### Tag the Current Page
 If you find a page you're browsing interesting and want to save it to Tag a Link, simply click the
-![AddCurrentPageButton-sm](https://github.com/user-attachments/assets/9faa1e0c-b9e8-4a50-9446-1d30b6fb6489)
+![AddCurrentPageButton-sm](https://github.com/user-attachments/assets/1ba3f8b7-068b-48f5-bbcf-365345ab287a)
  button to add it to the side panel.
 
 
