@@ -16,7 +16,7 @@ CTRL+click the <a href="https://chromewebstore.google.com/detail/jdafogofjinchgn
 
 3. **Enable Selection**: Click the switch button in the top left corner of the side panel to activate the Tag a Link Selection function.
 
-![SwitchOnSelectionFunction](https://github.com/user-attachments/assets/3a53aa9c-8783-4ac8-bab0-decc613bba34)
+![SwitchOnSelectionFunction](https://github.com/user-attachments/assets/15a6203d-f90c-4cdc-be5b-5122f9c7aeb3)
 
 <br/>
 
@@ -25,7 +25,7 @@ CTRL+click the <a href="https://chromewebstore.google.com/detail/jdafogofjinchgn
 
 * **Save the Link**: Click the link to save it. The link, then marking with a Tag a Link icon and a green border (see Image 2), will be added to the side panel with a **link preview**.
 
-![Click2SaveTagALink](https://github.com/user-attachments/assets/5643f60c-3781-4792-a844-fa14c51bf13f) 
+![Click2SaveTagALink](https://github.com/user-attachments/assets/5df0ea45-72e6-4afe-9dd4-29df9ccad8fa)
 
 * **Unselect the link**:  If you accidentally save a link, simply click the **stamp** (as shown in 2 above) to unselect it, and it will be removed from the side panel.
 
