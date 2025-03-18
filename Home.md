@@ -5,7 +5,7 @@ With Tag a Link, you can **focus on discovering** compelling content without the
 
  <br />
 
-![TopMenus](https://github.com/user-attachments/assets/1cb3be8d-2437-4bbb-87fd-3696f19d9e8e)
+![wl-problems02](https://github.com/user-attachments/assets/596bb21f-ec77-4b7b-adee-8352dc687382)
 
 ## How Tag a Link Helps
 * **Tag and Save**: Easily tag and save links to articles that catch your eye while browsing a page or search results.
@@ -20,7 +20,7 @@ With Tag a Link, you can **focus on discovering** compelling content without the
 2. **Open the Side Panel**: Click the icon to open the Tag a Link side panel (as shown on the above image).
 
 3. **Enable Selection**: Click the switch button at the top left corner of the panel to enable the Tag a Link Selection function.
-![TopMenus](https://github.com/user-attachments/assets/b7dcad51-afeb-4863-bb77-bd7eab0994ca)
+![TopMenus](https://github.com/user-attachments/assets/1cb3be8d-2437-4bbb-87fd-3696f19d9e8e)
 
 4. **Save Links**: When the selection function is enabled, hover over any link to see the Tag a Link icon ![tal_logo_16](https://github.com/user-attachments/assets/2ee3a321-d55d-4877-9a42-e5457b0e7272). Click the icon (as 1 below) to save the link to the side panel for later reading, allowing you to stay focused on your current task. A stamp would also be shown on the top of the saved link (as shown in 2 below).
 
