@@ -16,18 +16,18 @@ CTRL+click the <a href="https://chromewebstore.google.com/detail/jdafogofjinchgn
 
 3. **Enable Selection**: Click the switch button in the top left corner of the side panel to activate the Tag a Link Selection function.
 
-![SwitchOnSelectionFunction](https://github.com/user-attachments/assets/15a6203d-f90c-4cdc-be5b-5122f9c7aeb3)
+![SwitchOnSelectionFunction](https://github.com/user-attachments/assets/e366c1d8-f87a-48fb-af7a-6bce1efc9149)
 
 <br/>
 
 ### Click a Link to Save it to "Tag a Link" Side Panel
-* **Selection Function Enabled**: Once the Selection function is active, your cursor will change to the **Tag a Link icon** when hovering over a link (see Image 1). An **orange border** will highlight the link.
+* **Selection Function Enabled**: Once the Selection function is active, your cursor will change to the **Tag a Link icon** when hovering over a link (as 1 below). An **orange border** will highlight the link.
 
-* **Save the Link**: Click the link to save it. The link, then marking with a Tag a Link icon and a green border (see Image 2), will be added to the side panel with a **link preview**.
+* **Save the Link**: Click the link to save it. The link, then marking with a Tag a Link icon and a green border (as 2 below), will be added to the side panel with a **link preview**.
 
 ![Click2SaveTagALink](https://github.com/user-attachments/assets/5df0ea45-72e6-4afe-9dd4-29df9ccad8fa)
 
-* **Unselect the link**:  If you accidentally save a link, simply click the **stamp** (as shown in 2 above) to unselect it, and it will be removed from the side panel.
+* **Unselect the link**:  If you accidentally save a link, simply click the **stamp** (as 2 above) to unselect it, and it will be removed from the side panel.
 
 
 <br/>
@@ -43,11 +43,11 @@ If you find a page you're browsing interesting and want to save it to Tag a Link
 ### Saved Link: Link Preview Card
 A **Link Preview** card (as shown below) display the following information:
 
-![LinkPreviewShownInSidePanel](https://github.com/user-attachments/assets/18c41354-eede-4235-a42a-7bed4c4e3669)
+![LinkPreviewShownInSidePanel](https://github.com/user-attachments/assets/34fe6c5e-1769-45b1-ac3a-c0bf4bad4a6b)
 
 * **Color Bar**: Indicates the status of the page (Visited, Unread, or Archived) with colors matching the [filter buttons](#pre-defined-filters) at the header of the side panel.
 
-![StatusFilter](https://github.com/user-attachments/assets/bcf9453d-dab4-4dfd-a0b2-6cbb7d8ca167)
+![StatusFilter](https://github.com/user-attachments/assets/af32942a-8075-486d-924a-c46eee769c83)
 
 * **Title**: The title of the page. Due to space limitations, the full title may not be displayed. Hover over the title to view it in full as a tooltip.
 * **Thumbnail**: A thumbnail image from the page.
