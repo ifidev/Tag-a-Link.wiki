@@ -65,15 +65,16 @@ A **Link Preview** card (as shown below) display the following information:
 <br/>
 
 ### Click the Link Preview to load the page
-* Browse the side panel and click the **title** on a Link Preview card to load the article.
+* Browse the side panel and click the **title** on a Link Preview card to load the article and the hover menu will show up.
+
+![HoverMenu](https://github.com/user-attachments/assets/db406084-6494-470b-b371-86aa9f385595)
 
 <br/>
 
 ### What You Can Do After Reading the Article
-After reading or skimming the article, user can click the button 
-![hoverMenuBtn](https://github.com/user-attachments/assets/4f3b5266-c34c-4bba-8187-7bfa5ff7009b)
-to bring up the hover menu to:
+After reading or skimming the article, user can:
 
+* **Add Quick Note**.
 * **Bookmark the Link**: Add it to Chrome's bookmarks.
 * **Add to Reading List**: Save it to Chrome's reading list.
 * **Archive the Link**: Move it to the archive.
