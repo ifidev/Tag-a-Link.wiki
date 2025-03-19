@@ -65,7 +65,7 @@ A **Link Preview** card (as shown below) display the following information:
 <br/>
 
 ### Click the Link Preview to load the page
-* Browse the side panel and click the **title** on a Link Preview card to load the article and the hover menu will show up.
+* Browse the side panel and click the **title** on a Link Preview card to load the article in the current tab. The hover menu will also show up to support user to perform some follow-up actions (as described below).
 
 ![HoverMenu](https://github.com/user-attachments/assets/db406084-6494-470b-b371-86aa9f385595)
 
@@ -79,6 +79,17 @@ After reading or skimming the article, user can:
 * **Add to Reading List**: Save it to Chrome's reading list.
 * **Archive the Link**: Move it to the archive.
 * **Delete the Link**: Remove it permanently.
+
+<br/>
+
+### Add Note About the Page
+Click the add-quick-note icon ![MenuQuickNote](https://github.com/user-attachments/assets/7930e033-b4b9-41d7-a9c8-c6a39ce2f196) in the hover menu will bring up an input box as below. Add short notes (250 characters max.) to remark what this page is about or worth-noting. An icon would show up on the top right corner of the card to show the quick note is saved. The note can also easily copy to clipboard by clicking the copy note icon (see image).
+
+![QuickNoteInputSaved](https://github.com/user-attachments/assets/296c536f-9062-4ed1-b5a0-4c5d6d6a5c07)
+
+Quick note could be easily reviewed by mouse-over the quick-note icon on the top right corner (see image).
+
+![QuickNoteTooltips](https://github.com/user-attachments/assets/d4874902-7f4e-4fb6-8d79-8ea4f3278112)
 
 <br/>
 
