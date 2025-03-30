@@ -121,7 +121,7 @@ The link will be marked as "Unread" in Chrome Reading List (see image).
 * **Archive**: Click the archive icon ![MenuArchive](https://github.com/user-attachments/assets/42e6e13a-1afc-48d9-9fd5-f00bdaffaf1c)
 in the hover menu to move the card to the archive.  It will only appear when the Archived filter is selected (see image).
 
-![archivedLinks](https://github.com/user-attachments/assets/9ef6cc15-5db1-4758-a4c7-3aeb61f047b3)
+![archivedLinks](https://github.com/user-attachments/assets/7931f2d7-3f1e-46e4-9719-c3a6fab27455)
 
 * **Unarchive**: Click the unarchive icon
 ![MenuUnarchive](https://github.com/user-attachments/assets/11da83bb-21fa-4986-9ad7-d69979ed8a9d)
@@ -134,7 +134,7 @@ to move the card back from the archive.
 ### Keyword Search
 * Use the search box to find articles by keyword. Input the keyword(s) in the **search box** and hit **"Enter"**. 
 
-![SearchBox](https://github.com/user-attachments/assets/b67a8a95-16e8-4bda-91ef-fd46815cbbf0)
+![SearchBox](https://github.com/user-attachments/assets/94c27209-8f30-4a05-9da8-9a2b4ca04aa7)
 
 * Results will highlight keywords found in titles or descriptions. 
 
