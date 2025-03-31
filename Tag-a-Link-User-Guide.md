@@ -160,7 +160,7 @@ to clear the search and return to the full list.
 ### Pre-defined Folders
 * Links are organized into 9 pre-defined folders:
 
-![PredefinedSections](https://github.com/user-attachments/assets/0611875a-19b8-41f4-81ac-fa2d2c366eac) 
+![PredefinedSections](https://github.com/user-attachments/assets/6ab8c5a6-562f-4628-b9c0-11e12e7333ca)
 
 * Today
 * Yesterday
