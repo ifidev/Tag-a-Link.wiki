@@ -39,7 +39,7 @@ If you find a page you're browsing interesting and want to save it to Tag a Link
 
 If the page has been tagged before, a dialog will show to remind you and the link will be moved to the "Today" folder.
 
-![AddCurrentPageDialog](https://github.com/user-attachments/assets/e04982e2-106a-4dcd-966b-c408ed2475e3)
+![AddCurrentPageDialog](https://github.com/user-attachments/assets/18489eb1-dd5d-423a-a8ab-71330b6ac7de)
 
 <br/>
 
