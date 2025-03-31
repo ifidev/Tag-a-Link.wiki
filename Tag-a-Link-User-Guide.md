@@ -37,6 +37,9 @@ If you find a page you're browsing interesting and want to save it to Tag a Link
 ![AddCurrentPageButton-sm](https://github.com/user-attachments/assets/1ba3f8b7-068b-48f5-bbcf-365345ab287a)
  button to add it to the side panel.
 
+If the page has been tagged before, a dialog will show to remind you and the link will be moved to the "Today" folder.
+
+![AddCurrentPageDialog](https://github.com/user-attachments/assets/e04982e2-106a-4dcd-966b-c408ed2475e3)
 
 <br/>
 
