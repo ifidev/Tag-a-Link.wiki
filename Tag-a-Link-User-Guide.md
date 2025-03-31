@@ -138,7 +138,7 @@ to move the card back from the archive.
 
 * Results will highlight keywords found in titles or descriptions. 
 
-![textSearchResults](https://github.com/user-attachments/assets/8aa79291-d9d6-437f-baa5-1bd158737abe)
+![textSearchResults](https://github.com/user-attachments/assets/db4cde52-cdae-4d1e-bc2f-6d278024f531)
 
 * Click the remove search button 
 ![removeSearch](https://github.com/user-attachments/assets/f8bda986-a733-475d-aab9-c406b3f1f3db)
@@ -153,14 +153,14 @@ to clear the search and return to the full list.
 * **Unread**: Shows only unvisited links.
 * **Archived**: Show only archived links.
 
-![TopMenus](https://github.com/user-attachments/assets/8f2000be-a901-4b43-aa62-646a6670a099)
+![TopMenus](https://github.com/user-attachments/assets/a342a6b9-5815-49fe-a828-b8cabb059b72)
 
 <br/>
 
 ### Pre-defined Sections
 * Links are organized into 9 pre-defined sections:
 
- ![PredefinedSections](https://github.com/user-attachments/assets/b362717b-4fd8-45a3-903e-d2f2b4436e4a)  
+![PredefinedSections](https://github.com/user-attachments/assets/0611875a-19b8-41f4-81ac-fa2d2c366eac) 
 
 * Today
 * Yesterday
