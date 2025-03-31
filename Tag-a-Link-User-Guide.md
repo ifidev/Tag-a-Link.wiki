@@ -138,7 +138,7 @@ to move the card back from the archive.
 
 * Results will highlight keywords found in titles or descriptions. 
 
-![textSearchResults](https://github.com/user-attachments/assets/db4cde52-cdae-4d1e-bc2f-6d278024f531)
+![textSearchResults](https://github.com/user-attachments/assets/6a76748b-feed-4415-af1c-eb58b4b24fa0)
 
 * Click the remove search button 
 ![removeSearch](https://github.com/user-attachments/assets/f8bda986-a733-475d-aab9-c406b3f1f3db)
@@ -171,6 +171,29 @@ to clear the search and return to the full list.
 * This Year
 * Last Year
 * Previous Years
+
+<br/>
+
+### Links Removal by Batch
+
+There two ways to remove links by batch, "Clear All" and "Clear Links in Folder" 
+
+#### Clear All
+
+![ClearAllButton](https://github.com/user-attachments/assets/fce234f7-41d1-482e-96f3-8451e3e25747)
+
+Click the "Clear All" button, a dialog box will show to let user to choose which link categories to delete. Once confirmed, all links of the selected categories will be removed from the records.
+
+![ClearAllDialog](https://github.com/user-attachments/assets/9a1ef3eb-29db-4216-9a63-cac1853f9a23)
+
+#### Clear Links in Folder
+
+![ClearLinksInFolderButton](https://github.com/user-attachments/assets/13d4791b-8259-462e-af69-6c5949262af9)
+
+Click the ![MenuDelete](https://github.com/user-attachments/assets/a036d803-04c9-416f-ae16-fec75ac880a9) icon, a dialog box will show to inform the user which link category in this folder to be removed. The link category to be removed is depends on what pre-defined filter is used.  The "All" filter includes "Visited" and "Unread" categories. 
+
+![ClearLinksInFolderDialog](https://github.com/user-attachments/assets/9ff29ae7-17a2-47f8-8c1d-a5c5911eb835)
+
 
 
 
