@@ -1,7 +1,7 @@
 ### Install Tag a Link from Chrome Webstore
 CTRL+click the <a href="https://chromewebstore.google.com/detail/jdafogofjinchgnokmlhehlnbpijlplk">link</a> to go to Chrome Webstore and click the **Get** button on the top right corner to install Tag a Link. For MacOS, please use CMD+click instead. 
 
-![chromeStoreInstallGuide](https://github.com/user-attachments/assets/11cd30e4-ae50-4d06-ab22-78abe295a93c)
+![chromeStoreInstallGuide](https://github.com/user-attachments/assets/752ea4c7-cf12-4160-a7f1-e3a219c33f2d)
 
 <br/>
 
