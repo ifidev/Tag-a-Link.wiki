@@ -5,7 +5,7 @@ With Tag a Link, you can **focus on discovering** compelling content without the
 
  <br />
 
-![wl-problems02](https://github.com/user-attachments/assets/596bb21f-ec77-4b7b-adee-8352dc687382)
+![woTagALink-home](https://github.com/user-attachments/assets/53cfe31c-2623-4a11-870a-5e9e3066f947)
 
 ## How Tag a Link Helps
 * **Tag and Save**: Easily tag and save links to articles that catch your eye while browsing a page or search results.
