@@ -77,7 +77,7 @@ A **Link Preview** card (as shown below) display the following information:
 ### What You Can Do After Reading the Article
 After reading or skimming the article, user can:
 
-* **Add Quick Note**.
+* **Add Quick Note**: Note what the page is about or why it matters (max 250 characters).
 * **Bookmark the Link**: Add it to Chrome's bookmarks.
 * **Add to Reading List**: Save it to Chrome's reading list.
 * **Archive the Link**: Move it to the archive.
@@ -86,11 +86,15 @@ After reading or skimming the article, user can:
 <br/>
 
 ### Add Note About the Page
-Click the add-quick-note icon ![MenuQuickNote](https://github.com/user-attachments/assets/7930e033-b4b9-41d7-a9c8-c6a39ce2f196) in the hover menu will bring up an input box as below. Add short notes (250 characters max.) to remark what this page is about or worth-noting. An icon would show up on the top right corner of the card to show the quick note is saved. The note can also easily copy to clipboard by clicking the copy note icon (see image).
+Click the **Quick Note icon** ![MenuQuickNote](https://github.com/user-attachments/assets/7930e033-b4b9-41d7-a9c8-c6a39ce2f196) in the hover menu to open an input box. You can add a short note (up to 250 characters) to briefly describe the page or highlight something worth noting. 
+
+Once you click **Submit**, the input box will close, and a **Quick Note icon** will appear at the top-right corner of the link preview card, indicating that a note has been saved.
+
+Before closing the input box, you can **copy the note to your clipboard** by clicking the copy icon (see image).
 
 ![QuickNoteInputSaved](https://github.com/user-attachments/assets/296c536f-9062-4ed1-b5a0-4c5d6d6a5c07)
 
-Quick note could be easily reviewed by mouse-over the quick-note icon on the top right corner (see image).
+To **view the note**, simply hover over the Quick Note icon (see image). To **edit or update the note**, click the icon again - the input box will reopen with your existing note ready for editing.
 
 ![QuickNoteTooltips](https://github.com/user-attachments/assets/d4874902-7f4e-4fb6-8d79-8ea4f3278112)
 
