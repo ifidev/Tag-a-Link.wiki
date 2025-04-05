@@ -181,15 +181,14 @@ to clear the search and return to the full list.
 
 <br/>
 
-### Links Removal by Batch
-
-There two ways to remove links by batch, "Clear All" and "Clear Links in Folder" 
+### Batch Removal of Saved Links
+Tag a Link offers two convenient ways to remove saved links in bulk: **Clear All** and **Clear Links in Folder**.
 
 #### Clear All
 
 ![ClearAllButton](https://github.com/user-attachments/assets/fce234f7-41d1-482e-96f3-8451e3e25747)
 
-Click the "Clear All" button, a dialog box will show to let user to choose which link categories to delete. Once confirmed, all links of the selected categories will be removed from the records.
+Click the **"Clear All"** button to open a dialog box where you can choose which link categories to delete (e.g. Unread, Visited). Once confirmed, all links in the selected categories will be permanently removed from your records.
 
 ![ClearAllDialog](https://github.com/user-attachments/assets/9a1ef3eb-29db-4216-9a63-cac1853f9a23)
 
@@ -197,7 +196,9 @@ Click the "Clear All" button, a dialog box will show to let user to choose which
 
 ![ClearLinksInFolderButton](https://github.com/user-attachments/assets/13d4791b-8259-462e-af69-6c5949262af9)
 
-Click the ![MenuDelete](https://github.com/user-attachments/assets/a036d803-04c9-416f-ae16-fec75ac880a9) icon, a dialog box will show to inform the user which link category in this folder to be removed. The link category to be removed is depends on what pre-defined filter is used.  The "All" filter includes "Visited" and "Unread" categories. 
+Click the ![MenuDelete](https://github.com/user-attachments/assets/a036d803-04c9-416f-ae16-fec75ac880a9) icon in the folder's menu to bring up a dialog box confirming which category of links will be removed. 
+
+For example, the **"All"** filter includes both **Visited** and **Unread** links, so clearing it will remove both types from the folder.
 
 ![ClearLinksInFolderDialog](https://github.com/user-attachments/assets/9ff29ae7-17a2-47f8-8c1d-a5c5911eb835)
 
